@@ -1,0 +1,41 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+    line-height: 1.6;
+
+}
+
+
+nav a:hover {
+    background-color: #f5f5f5;
+    border-color: rgb(171, 5, 5);
+    color: rgb(18, 18, 18);
+ }
+ h1,h2,h3{
+    text-align: center;
+    text-decoration: double;
+    text-decoration-style: underline;
+    background-color: hwb(225 46% 20% / 0.342);
+
+}
+nav a {
+    display: inline-block;
+    color: #234dd7bb;
+    text-decoration: none;
+    margin: 0 20px;
+    font-size: 18px;
+    font-weight: bold;
+    transition: 0.3s;
+    border: solid 1px transparent;
+    border-radius: 5px;
+    border-color: black;
+    padding: 10px 10px;
+    background-color: #186ff0b6;
+
+ }
+ nav a:hover {
+    background-color: #2453c1c5;
+    border-color: rgb(171, 5, 5);
+    color: rgb(18, 18, 18);
+ }
